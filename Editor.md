@@ -2,7 +2,7 @@
 
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/select_dir.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/select_dir.png]]
     </div>
     <div class="11u 10u(medium)">
         <strong class="selected">Select directory</strong> and show children beneath.
@@ -12,7 +12,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/select_file.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/select_file.png]]
     </div>
     <div class="11u 10u(medium)">
         <strong class="selected">Select file</strong> and show content in the editor.
@@ -24,7 +24,7 @@
 
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/login.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/login.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>login</strong> popup and fill your credentials when session expires.
@@ -34,7 +34,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/db_admin.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/db_admin.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>database administration</strong> page in new browser tab.
@@ -44,7 +44,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/compare.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/compare.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>compare text</strong> page in new browser tab.
@@ -54,7 +54,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/search.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/search.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>search/replace</strong> popup. 
@@ -75,7 +75,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/home.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/home.png]]
     </div>
     <div class="11u 10u(medium)">
         Set <strong>home directory</strong>. Select a directory that you want to become 
@@ -88,7 +88,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/open_editor.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/open_editor.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>editor</strong> in new brower tab 
@@ -99,7 +99,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/repo_user.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/repo_user.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>repository</strong> popup and fill <strong class="main">Repository Name</strong> (e.g. SVN, GIT), 
@@ -114,7 +114,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/file_history.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/file_history.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>repository file history</strong> in new brower tab 
@@ -125,7 +125,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/repo_status.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/repo_status.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong>repository status</strong> in new brower tab for the <strong>home directory</strong>.
@@ -135,7 +135,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/log_history.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/log_history.png]]
     </div>
     <div class="11u 10u(medium)">
         Show <strong>repository log history</strong> in new brower tab for the <strong>home directory</strong>.
@@ -145,7 +145,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/commit_history.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/commit_history.png]]
     </div>
     <div class="11u 10u(medium)">
         Show <strong>repository commit history</strong> in new brower tab for the <strong>home directory</strong>.
@@ -155,7 +155,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/file_upload.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/file_upload.png]]
     </div>
     <div class="11u 10u(medium)">
         Select files to upload.
@@ -165,7 +165,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/upload_file.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/upload_file.png]]
     </div>
     <div class="11u 10u(medium)">
         Upload files in the <strong class="selected">selected directory</strong>.
@@ -175,7 +175,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/create_file.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/create_file.png]]
     </div>
     <div class="11u 10u(medium)">
         Create <strong>file</strong> in the <strong class="selected">selected directory</strong>.
@@ -185,7 +185,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/create_dir.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/create_dir.png]]
     </div>
     <div class="11u 10u(medium)">
         Create <strong>directory</strong> in the <strong class="selected">selected directory</strong>.
@@ -195,7 +195,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/remove_file.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/remove_file.png]]
     </div>
     <div class="11u 10u(medium)">
         Remove <strong class="selected">selected file</strong>.
@@ -205,7 +205,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/remove_dir.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/remove_dir.png]]
     </div>
     <div class="11u 10u(medium)">
         Remove <strong class="selected">selected directory</strong>.
@@ -215,7 +215,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/move_file.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/move_file.png]]
     </div>
     <div class="11u 10u(medium)">
         Move <strong class="selected">selected file</strong>.
@@ -225,7 +225,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/move_dir.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/move_dir.png]]
     </div>
     <div class="11u 10u(medium)">
         Move <strong class="selected">selected directory</strong>.
@@ -235,7 +235,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/open_file_new.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/open_file_new.png]]
     </div>
     <div class="11u 10u(medium)">
         Open <strong class="selected">selected file</strong> in new browser tab.
@@ -245,7 +245,7 @@
 <br/>
 <div class="row doc-row">
     <div class="2u">
-        [[https://github.com/cyberz-eu/octopus/blob/master/wiki/img/save.png]]
+        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/save.png]]
     </div>
     <div class="10u">
         Save content of <strong>editor</strong> to <strong class="selected">selected file</strong>.
