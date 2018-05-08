@@ -195,7 +195,7 @@ like <code>local status, err = pcall(process, db, data)</code>.
 <br/>
 <div class="row doc-row">
     <div class="12u">
-        <strong class="main">db:export()</strong> - export all objects from the database to <strong>core/src/import.lua</strong> 
+        <strong class="main">db:export()</strong> - export all objects from the database to <strong>import.lua</strong> file in the extensions directory
     </div>
 </div>
 
@@ -205,7 +205,7 @@ like <code>local status, err = pcall(process, db, data)</code>.
         <strong class="main">db:import(import)</strong> - import objects to database, the argument <strong>import</strong> can be either: 
     </div>
     <div class="11u -1u">
-        <strong>nil</strong> - then file <strong>core/src/import.lua</strong> will imported.
+        <strong>nil</strong> - then file <strong>import.lua</strong> in the extensions directory will imported.
         <br/>
         <strong>string</strong> - then that module will be required and imported.
         <br/>
