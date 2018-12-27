@@ -70,16 +70,16 @@ config.access = {
         script = "filter/ShopRedirectOnSessionTimeoutFilter.lua"
     },
 }
-config.locations = {
+config.location = {
     {
         name = "/account", 
-        script = "controllers/account/AccountPageController.lua", 
+        script = "controller/account/AccountPageController.lua", 
         access = "ShopRedirectOnSessionTimeoutFilter"
     },
     {
         name = "/account/addUpdateAddress", 
         requestBody = true, 
-        script = "controllers/account/AccountAddUpdateAddressController.lua", 
+        script = "controller/account/AccountAddUpdateAddressController.lua", 
         access = "ShopThrowErrorOnSessionTimeoutFilter"
     },
 }
