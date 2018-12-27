@@ -6,13 +6,13 @@ They consist of javascript file and optional stylesheet file.
 </p>
 <p>
 Widgets can also have pure html representation in the form of backend templates - see extension configuration 
-for <strong>config.htmltemplates</strong>. 
+for <strong>config.html</strong>. 
 </p>
 
 <h4>How to define a widget</h4>
 <p>
 Widget is defined inside <strong class="selected">src</strong> directory and needs to be declared
-in <strong>config.javascripts</strong> and <strong>config.stylesheet</strong> (if necessary)
+in <strong>config.javascript</strong> and <strong>config.stylesheet</strong> (if necessary)
 in <strong class="selected">config.lua</strong> file.
 
 <pre>
