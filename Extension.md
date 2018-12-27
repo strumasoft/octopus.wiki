@@ -60,7 +60,7 @@ config.html = {
 	{name = "CMSTemplate", script = "widget/CMSTemplate.html"},
 }
 
-config.javascripts = {
+config.javascript = {
 	{name = "ProductDetail", script = "widget/ProductDetail.js"},
 	{name = "Error", script = "widget/Error.js", into = "error.js"},
 }
