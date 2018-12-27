@@ -3,7 +3,6 @@
 Security extension defines <strong>user</strong>, <strong>group</strong> and <strong>permission</strong> types. 
 Based on them <strong>user service</strong> implements authentication and authorization of users.
 
-<br/>
 <div class="row doc-row">
     <div class="12u">
         <strong class="main">userService.authenticate(db, email, password)</strong>
@@ -54,8 +53,6 @@ Based on them <strong>user service</strong> implements authentication and author
 </div>
 
 <br/>
-<br/>
-
 <h4>Security filter</h4>
 
 Security in <strong>octopus</strong> is implemented as <strong>access phase handler</strong>. 
@@ -108,6 +105,19 @@ ngx.exit(ngx.HTTP_OK)
 </code>
 </pre>
 
+<br/>
+<h4>Example: Register user</h4>
+<pre>
+<code>
+local userService = require "userService"
+local database = require "database"
+
+local db = database.connect()
+userService.register(db, "test@test.com", "test")
+</code>
+</pre>
+
+<br/>
 <h4>Dependencies</h4>
 <p>
 <a href="/cyberz-eu/octopus/wiki/Object-relational-mapping" >Object-relational mapping</a>
