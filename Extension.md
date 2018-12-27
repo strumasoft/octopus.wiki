@@ -18,9 +18,9 @@ The file names and their places inside <strong class="selected">src</strong> dir
 <strong class="selected">src</strong> directory except those in <strong>config.static</strong> 
 and <strong>config.forbidstatic</strong> which are relative to the extension directory.
 <br/>
-The <code>name</code> parameter in <strong>config.locations</strong>, <strong>config.access</strong>, 
-<strong>config.javascripts</strong>, <strong>config.stylesheets</strong>, <strong>config.htmltemplates</strong>, 
-<strong>config.tests</strong> and <strong>config.modules</strong> is left for overriding.
+The <code>name</code> parameter in <strong>config.location</strong>, <strong>config.access</strong>, 
+<strong>config.html</strong>, <strong>config.javascript</strong>, <strong>config.stylesheet</strong>,  
+and <strong>config.module</strong> is left for overriding.
 </p>
 
 The format of the <strong class="selected">config.lua</strong> is like this:
@@ -39,14 +39,14 @@ config.localization = {
     helloMessage = {en = "Hello World", bg = "Здравейте!!!!"}
 }
 
-config.locations = {
-	{name = "/hello", script = "controllers/HelloWorldController.lua"},
-	{name = property.homePageUrl, script = "controllers/HomePageController.lua"},
+config.location = {
+	{name = "/hello", script = "controller/HelloWorldController.lua"},
+	{name = property.homePageUrl, script = "controller/HomePageController.lua"},
 	{name = property.accountPageUrl, 
-	    script = "controllers/AccountPageController.lua", 
+	    script = "controller/AccountPageController.lua", 
 	    access = "ShopRedirectOnSessionTimeoutFilter"},
 	{name = "/contactUs", 
-	    script = "controllers/ContactUsController.lua", 
+	    script = "controller/ContactUsController.lua", 
 	    requestBody = true,
 	    resolver = "8.8.8.8"},
 }
@@ -56,34 +56,30 @@ config.access = {
     {name = "ShopThrowErrorOnSessionTimeoutFilter", script = "filter/ShopThrowErrorOnSessionTimeoutFilter.lua"},
 }
 
+config.html = {
+	{name = "CMSTemplate", script = "widget/CMSTemplate.html"},
+}
+
 config.javascripts = {
-	{name = "ProductDetail", script = "widgets/ProductDetail.js"},
-	{name = "Error", script = "widgets/Error.js", into = "error.js"},
+	{name = "ProductDetail", script = "widget/ProductDetail.js"},
+	{name = "Error", script = "widget/Error.js", into = "error.js"},
 }
 
-config.stylesheets = {
-	{name = "ProductDetail", script = "widgets/ProductDetail.css"},
-	{name = "Error", script = "widgets/Error.css", into = "error.css"},
+config.stylesheet = {
+	{name = "ProductDetail", script = "widget/ProductDetail.css"},
+	{name = "Error", script = "widget/Error.css", into = "error.css"},
 }
 
-config.htmltemplates = {
-	{name = "CMSTemplate", script = "widgets/CMSTemplate.html"},
-}
-
-config.modules = {
+config.module = {
 	{name = "shopImport", script = "import.lua"},
-	{name = "priceService", script = "modules/PriceService.lua"},
-}
-
-config.tests = {
-    {name = "testshop", script = "tests.js"}
+	{name = "priceService", script = "module/PriceService.lua"},
 }
 
 config.parse = {
-	{name = "/build/static/nav.css", script = "widgets/nav.css"}
+	{name = "/build/static/nav.css", script = "widget/nav.css"}
 }
 
-config.types = {
+config.type = {
     "types.lua"
 }
 
@@ -136,7 +132,7 @@ return config -- return extension configuration
 <br/>
 <div class="row doc-row">
     <div class="12u">
-        <strong class="main">config.locations</strong> - configuration for controllers
+        <strong class="main">config.location</strong> - configuration for controllers
     </div>
     <div class="11u -1u">
         <div class="row doc-row">
@@ -217,7 +213,34 @@ return config -- return extension configuration
 <br/>
 <div class="row doc-row">
     <div class="12u">
-        <strong class="main">config.javascripts</strong> - configuration for widgets (javascript part)
+        <strong class="main">config.html</strong> - configuration for widgets (html part)
+    </div>
+    <div class="11u -1u">
+        <div class="row doc-row">
+            <div class="12u">
+                <strong class="main">name</strong>
+            </div>
+            <div class="11u -1u">
+                Name of widget. 
+                This property is for overriding - in the build process when HTML files are aggregated into the <strong>html.lua</strong> map 
+                the last file, from the last extension, will be placed only.
+            </div>
+        </div>
+        <div class="row doc-row">
+            <div class="12u">
+                <strong class="main">script</strong>
+            </div>
+            <div class="11u -1u">
+                Path to HTML file. Relative to <strong class="selected">src</strong> directory.
+            </div>
+        </div>
+    </div>
+</div>
+
+<br/>
+<div class="row doc-row">
+    <div class="12u">
+        <strong class="main">config.javascript</strong> - configuration for widgets (javascript part)
     </div>
     <div class="11u -1u">
         <div class="row doc-row">
@@ -253,7 +276,7 @@ return config -- return extension configuration
 <br/>
 <div class="row doc-row">
     <div class="12u">
-        <strong class="main">config.stylesheets</strong> - configuration for widgets (stylesheet part)
+        <strong class="main">config.stylesheet</strong> - configuration for widgets (stylesheet part)
     </div>
     <div class="11u -1u">
         <div class="row doc-row">
@@ -289,34 +312,7 @@ return config -- return extension configuration
 <br/>
 <div class="row doc-row">
     <div class="12u">
-        <strong class="main">config.htmltemplates</strong> - configuration for widgets (html part)
-    </div>
-    <div class="11u -1u">
-        <div class="row doc-row">
-            <div class="12u">
-                <strong class="main">name</strong>
-            </div>
-            <div class="11u -1u">
-                Name of widget. 
-                This property is for overriding - in the build process when HTML files are aggregated into the <strong>htmltemplates.lua</strong> map 
-                the last file, from the last extension, will be placed only.
-            </div>
-        </div>
-        <div class="row doc-row">
-            <div class="12u">
-                <strong class="main">script</strong>
-            </div>
-            <div class="11u -1u">
-                Path to HTML file. Relative to <strong class="selected">src</strong> directory.
-            </div>
-        </div>
-    </div>
-</div>
-
-<br/>
-<div class="row doc-row">
-    <div class="12u">
-        <strong class="main">config.modules</strong> - configuration for modules (a.k.a. services)
+        <strong class="main">config.module</strong> - configuration for modules (a.k.a. services)
     </div>
     <div class="11u -1u">
         <div class="row doc-row">
@@ -336,32 +332,6 @@ return config -- return extension configuration
             </div>
             <div class="11u -1u">
                 Path to Lua file. Relative to <strong class="selected">src</strong> directory.
-            </div>
-        </div>
-    </div>
-</div>
-
-<br/>
-<div class="row doc-row">
-    <div class="12u">
-        <strong class="main">config.tests</strong> - configuration for tests
-    </div>
-    <div class="11u -1u">
-        <div class="row doc-row">
-            <div class="12u">
-                <strong class="main">name</strong>
-            </div>
-            <div class="11u -1u">
-                Name of test. 
-                This property is for overriding - the last JS file, from the last extension, will be executed.
-            </div>
-        </div>
-        <div class="row doc-row">
-            <div class="12u">
-                <strong class="main">script</strong>
-            </div>
-            <div class="11u -1u">
-                Path to JS file. Relative to <strong class="selected">src</strong> directory.
             </div>
         </div>
     </div>
@@ -396,7 +366,7 @@ return config -- return extension configuration
 <br/>
 <div class="row doc-row">
     <div class="12u">
-        <strong class="main">config.types</strong> - configuration for <a href="/octopus/documentation?doc=orm">type system</a>
+        <strong class="main">config.type</strong> - configuration for <a href="https://github.com/cyberz-eu/octopus/wiki/Object-relational-mapping">type system</a>
     </div>
     <div class="11u -1u">
         List of type configuration files. Relative to <strong class="selected">src</strong> directory.
@@ -431,14 +401,14 @@ So, the directory structure look like this:
 <i>extension-name</i>
     config.lua
     src
-        controllers
+        controller
             HelloWorldController.lua
             HomePageController.lua
             AccountPageController.lua
             ContactUsController.lua
-        modules
+        module
             PriceService.lua
-        widgets
+        widget
             CMSTemplate.html
             Error.css
             Error.js
@@ -447,7 +417,6 @@ So, the directory structure look like this:
             nav.css
         import.lua
         types.lua
-        tests.js
     static
     secret
 </code>
