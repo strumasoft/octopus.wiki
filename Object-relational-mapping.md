@@ -5,7 +5,7 @@ In <strong>octopus</strong> you can define your own types and persist their inst
 Two databases are supported: MySQL (via <a href="https://github.com/openresty/lua-resty-mysql" >lua-resty-mysql</a>) 
 and PostgreSQL (via <a href="https://github.com/azurewang/lua-resty-postgres" >lua-resty-postgres</a>). 
 On top of them a persistence layer is created to map each Lua object to database table row. 
-The persistence layer is implemented in the <a href="/octopus/extension/orm" >object-relational mapping</a> extension
+The persistence layer is implemented in the <a href="https://github.com/strumasoft/octopus/tree/master/extensions/orm" >object-relational mapping</a> extension
 as module/service called <strong class="selected">database</strong> that can connect, search, add, delete, update,  
 execute transactions and finally close the connection to the database. All queries perfomed by the persistence layer 
 can serialized to prepared statements by setting the property <strong class="main">usePreparedStatement</strong> to <strong>true</strong>.
