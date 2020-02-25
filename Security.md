@@ -120,5 +120,5 @@ userService.register(db, "test@test.com", "test")
 <br/>
 <h4>Dependencies</h4>
 <p>
-<a href="/cyberz-eu/octopus/wiki/Object-relational-mapping" >Object-relational mapping</a>
+<a href="https://github.com/strumasoft/octopus/wiki/Object-relational-mapping" >Object-relational mapping</a>
 </p>
