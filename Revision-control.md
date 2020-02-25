@@ -7,7 +7,7 @@
 
 <div class="row doc-row">
     <div class="3u 4u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/compare_button.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/compare_button.png]]
     </div>
     <div class="9u 8u(medium)">
         Compare 2 selected revisions of the file.
@@ -18,7 +18,7 @@
 <h4>Repository Status</h4>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/commit.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/commit.png]]
     </div>
     <div class="11u 10u(medium)">
         Commit all selected files.
@@ -28,7 +28,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/update.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/update.png]]
     </div>
     <div class="11u 10u(medium)">
         Update repository (<strong>home directory</strong>) to <strong class="main">Revision</strong> (e.g. HEAD, 1234)
@@ -38,7 +38,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/revert.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/revert.png]]
     </div>
     <div class="11u 10u(medium)">
         Revert all changes in the selected file or revert <strong>home directory</strong> 
@@ -49,7 +49,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/merge.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/merge.png]]
     </div>
     <div class="11u 10u(medium)">
         Merge <strong>home directory</strong> from one to other revision.
@@ -59,7 +59,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/refresh.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/refresh.png]]
     </div>
     <div class="11u 10u(medium)">
         Refresh/Cleanup repository (<strong>home directory</strong>).
@@ -69,7 +69,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/erese.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/erese.png]]
     </div>
     <div class="11u 10u(medium)">
         Remove selected untracked file or remove all untracked files in repository (<strong>home directory</strong>).
@@ -79,7 +79,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/add_file.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/add_file.png]]
     </div>
     <div class="11u 10u(medium)">
         Add selected file to repository (if it is marked with ?).
@@ -89,7 +89,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/remove_file_new.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/remove_file_new.png]]
     </div>
     <div class="11u 10u(medium)">
         Remove selected file from repository.
@@ -99,7 +99,7 @@
 <br/>
 <div class="row doc-row">
     <div class="1u 2u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/open_file_new.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/open_file_new.png]]
     </div>
     <div class="11u 10u(medium)">
         Open selected file in new browser tab.
@@ -109,7 +109,7 @@
 <br/>
 <div class="row doc-row">
     <div class="3u 4u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/compare_button.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/compare_button.png]]
     </div>
     <div class="9u 8u(medium)">
         Compare HEAD and LOCAL revision of the selected file .
@@ -121,7 +121,7 @@
 
 <div class="row doc-row">
     <div class="2u 3u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/old.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/old.png]]
     </div>
     <div class="10u 9u(medium)">
         Click to see the old content.
@@ -131,7 +131,7 @@
 <br/>
 <div class="row doc-row">
     <div class="2u 3u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/new.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/new.png]]
     </div>
     <div class="10u 9u(medium)">
         Click to see the new content.
@@ -141,7 +141,7 @@
 <br/>
 <div class="row doc-row">
     <div class="2u 3u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/diff.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/diff.png]]
     </div>
     <div class="10u 9u(medium)">
         Click to see the <strong>jsdifflib</strong> difference between the 2 revisions.
@@ -151,7 +151,7 @@
 <br/>
 <div class="row doc-row">
     <div class="2u 3u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/match.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/match.png]]
     </div>
     <div class="10u 9u(medium)">
         Click to see the <strong>google-diff-match-patch</strong> difference between the 2 revisions.
@@ -161,7 +161,7 @@
 <br/>
 <div class="row doc-row">
     <div class="2u 3u(medium)">
-        [[https://github.com/cyberz-eu/octopus-wiki/blob/master/wiki/img/patch.png]]
+        [[https://github.com/strumasoft/octopus-wiki/blob/master/wiki/img/patch.png]]
     </div>
     <div class="10u 9u(medium)">
         Click to see the <strong>SVN (Git) patch</strong> between the 2 revisions.
@@ -171,14 +171,14 @@
 <br/>
 <h4>Dependencies (only is security filters are enabled)</h4>
 <p>
-<a href="/cyberz-eu/octopus/wiki/Object-relational-mapping" >Object-relational mapping</a>
+<a href="https://github.com/strumasoft/octopus/wiki/Object-relational-mapping" >Object-relational mapping</a>
 <br/>
-<a href="/cyberz-eu/octopus/wiki/Security" >Security</a>
+<a href="https://github.com/strumasoft/octopus/wiki/Security" >Security</a>
 <br/>
-<a href="/cyberz-eu/octopus/wiki/Database-administration" >Database administration</a>
+<a href="https://github.com/strumasoft/octopus/wiki/Database-administration" >Database administration</a>
 </p>
 
 <h4>Dependencies from other extensions</h4>
 <p>
-<a href="/cyberz-eu/octopus/wiki/Editor" >Editor</a>
+<a href="https://github.com/strumasoft/octopus/wiki/Editor" >Editor</a>
 </p>
