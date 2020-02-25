@@ -168,7 +168,7 @@ return config -- return extension configuration
             </div>
             <div class="11u -1u">
                 Add resolver directive to location, for more information check 
-                <a href="http://wiki.nginx.org/HttpCoreModule#resolver" >resolver</a>.
+                <a href="http://nginx.org/en/docs/http/ngx_http_core_module.html#resolver" >resolver</a>.
             </div>
         </div>
         <div class="row doc-row">
@@ -177,7 +177,7 @@ return config -- return extension configuration
             </div>
             <div class="11u -1u">
                 Add access phase handler, for more information check 
-                <a href="http://wiki.nginx.org/HttpCoreModule#access_by_lua" >access_by_lua</a>.
+                <a href="https://github.com/openresty/lua-nginx-module#access_by_lua_file" >access_by_lua_file</a>.
                 The script works as a filter and it is executed before the main controller.
             </div>
         </div>
@@ -366,7 +366,7 @@ return config -- return extension configuration
 <br/>
 <div class="row doc-row">
     <div class="12u">
-        <strong class="main">config.type</strong> - configuration for <a href="https://github.com/cyberz-eu/octopus/wiki/Object-relational-mapping">type system</a>
+        <strong class="main">config.type</strong> - configuration for <a href="https://github.com/strumasoft/octopus/wiki/Object-relational-mapping">type system</a>
     </div>
     <div class="11u -1u">
         List of type configuration files. Relative to <strong class="selected">src</strong> directory.
